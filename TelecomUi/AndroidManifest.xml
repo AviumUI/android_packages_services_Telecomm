@@ -44,6 +44,7 @@
     <application
         android:usesCleartextTraffic="false"
         android:enabled="false"
+        android:enableOnBackInvokedCallback="true"
         android:supportsRtl="true"
         android:directBootAware="true">
 

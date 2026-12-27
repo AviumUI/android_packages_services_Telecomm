@@ -15,12 +15,11 @@
 -->
 
 <resources>
-     <!--follows the dialer theme color-->
-     <color name="background_color">#fafafa</color>
+     <!-- Dynamic Material 3 Expressive Settings tokens -->
+     <color name="background_color">@color/settingslib_materialColorSurfaceContainer</color>
 
-     <!--Use the one consistence with dialer-->
-     <color name="blocked_numbers_divider_color">#d8d8d8</color>
-     <color name="blocked_numbers_primary_text_color">#202124</color>
-     <color name="blocked_numbers_secondary_text_color">#5f6368</color>
+     <color name="blocked_numbers_divider_color">@color/settingslib_materialColorOutlineVariant</color>
+     <color name="blocked_numbers_primary_text_color">@color/settingslib_materialColorOnSurface</color>
+     <color name="blocked_numbers_secondary_text_color">@color/settingslib_materialColorOnSurfaceVariant</color>
 
 </resources>
